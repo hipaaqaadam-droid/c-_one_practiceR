@@ -1,0 +1,17 @@
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\bin\Debug\net9.0-windows\student result.exe
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\bin\Debug\net9.0-windows\student result.deps.json
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\bin\Debug\net9.0-windows\student result.runtimeconfig.json
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\bin\Debug\net9.0-windows\student result.dll
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\bin\Debug\net9.0-windows\student result.pdb
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student_result.Form1.resources
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.AssemblyInfo.cs
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.sourcelink.json
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.dll
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\refint\student result.dll
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.pdb
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\student result.genruntimeconfig.cache
+C:\Users\hp\Desktop\C#\c-_one_practiceR\student\student result\student result\obj\Debug\net9.0-windows\ref\student result.dll

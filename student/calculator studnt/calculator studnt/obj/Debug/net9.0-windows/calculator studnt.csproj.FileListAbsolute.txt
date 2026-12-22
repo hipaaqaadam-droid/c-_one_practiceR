@@ -1,0 +1,16 @@
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator_studnt.Form1.resources
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator studnt.csproj.GenerateResource.cache
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator studnt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator studnt.AssemblyInfoInputs.cache
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator studnt.AssemblyInfo.cs
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator studnt.csproj.CoreCompileInputs.cache
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\bin\Debug\net9.0-windows\calculator studnt.exe
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\bin\Debug\net9.0-windows\calculator studnt.deps.json
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\bin\Debug\net9.0-windows\calculator studnt.runtimeconfig.json
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\bin\Debug\net9.0-windows\calculator studnt.dll
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\bin\Debug\net9.0-windows\calculator studnt.pdb
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator studnt.dll
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\refint\calculator studnt.dll
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator studnt.pdb
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\calculator studnt.genruntimeconfig.cache
+C:\Users\yusra\Desktop\student\calculator studnt\calculator studnt\obj\Debug\net9.0-windows\ref\calculator studnt.dll
